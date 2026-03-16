@@ -1,0 +1,17 @@
+# Secret credentials — NEVER upload
+.env
+.zerodha_token
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Data & cache — too large
+data_cache/
+logs/
+reports_output/
+
+# Mac
+.DS_Store
